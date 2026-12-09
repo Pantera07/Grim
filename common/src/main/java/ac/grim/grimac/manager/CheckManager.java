@@ -103,6 +103,8 @@ public class CheckManager implements BasicReloadable {
                 .put(VehiclePredictionRunner.class, new VehiclePredictionRunner(player))
                 .put(CompensatedInventory.class, player.inventory)
                 .put(Reach.class, new Reach(player))
+                .put(Hitboxes.class, new Hitboxes(player)) // Hitboxes is invoked by Reach
+                .put(WallHit.class, new WallHit(player))
                 .put(PacketEntityReplication.class, player.packetEntityReplication)
                 .put(CompensatedCameraEntity.class, player.cameraEntity)
                 .put(AttackCooldownHandler.class, player.attackCooldown)
