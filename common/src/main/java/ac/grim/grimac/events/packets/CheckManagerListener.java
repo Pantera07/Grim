@@ -222,7 +222,7 @@ public class CheckManagerListener extends PacketListenerAbstract {
         final float lookPitch = player.pitch;
         player.yaw = yaw;
         player.pitch = pitch;
-        HitData data = fills
+        BlockHitData data = fills
                 ? WorldRayTrace.getNearestBlockHitResult(player, StateTypes.AIR, false, true, true)
                 : WorldRayTrace.getNearestBlockHitResult(player, null, true, false, true);
         player.yaw = lookYaw;
