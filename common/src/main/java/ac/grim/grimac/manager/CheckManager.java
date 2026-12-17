@@ -138,6 +138,7 @@ public class CheckManager implements BasicReloadable {
                 .put(BadPacketsT.class, new BadPacketsT(player))
                 .put(BadPacketsU.class, new BadPacketsU(player))
                 .put(BadPacketsV.class, new BadPacketsV(player))
+                .put(BadPacketsW.class, new BadPacketsW(player))
                 .put(BadPacketsX.class, new BadPacketsX(player))
                 .put(BadPacketsY.class, new BadPacketsY(player))
                 .put(BadPacketsZ.class, new BadPacketsZ(player))
@@ -145,14 +146,12 @@ public class CheckManager implements BasicReloadable {
                 // break
                 .put(AirLiquidBreak.class, new AirLiquidBreak(player))
                 .put(FarBreak.class, new FarBreak(player))
-                .put(FastBreak.class, new FastBreak(player))
                 .put(InvalidBreak.class, new InvalidBreak(player))
                 .put(MultiBreak.class, new MultiBreak(player))
                 .put(NoSwingBreak.class, new NoSwingBreak(player))
                 .put(PositionBreakA.class, new PositionBreakA(player))
                 .put(PositionBreakB.class, new PositionBreakB(player))
                 .put(RotationBreak.class, new RotationBreak(player))
-                .put(WrongBreak.class, new WrongBreak(player))
 
                 // chat
                 .put(ChatA.class, new ChatA(player))
@@ -168,6 +167,7 @@ public class CheckManager implements BasicReloadable {
                 .put(MultiInteractA.class, new MultiInteractA(player))
                 .put(MultiInteractB.class, new MultiInteractB(player))
                 .put(SelfInteract.class, new SelfInteract(player))
+                .put(FastStab.class, new FastStab(player))
 
                 // crash
                 .put(CrashA.class, new CrashA(player))
@@ -272,6 +272,10 @@ public class CheckManager implements BasicReloadable {
                 // debug
                 .put(SuperDebug.class, new SuperDebug(player))
                 .put(DebugHandler.class, new DebugHandler(player))
+
+                // Update mining targets together after other checks can cancel the start.
+                .put(FastBreak.class, new FastBreak(player))
+                .put(WrongBreak.class, new WrongBreak(player))
 
                 // processors intended to run last
                 .put(SetbackTeleportUtil.class, new SetbackTeleportUtil(player)) // Avoid teleporting to new position, update safe pos last
