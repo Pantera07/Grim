@@ -161,6 +161,7 @@ public class CheckManager implements BasicReloadable {
 
                 // combat
                 .put(Hitboxes.class, new Hitboxes(player)) // invoked by Reach
+                .put(WallHit.class, new WallHit(player))
                 .put(InvalidInteractCursor.class, new InvalidInteractCursor(player))
                 .put(InvalidInteractTarget.class, new InvalidInteractTarget(player))
                 .put(MultiInteractA.class, new MultiInteractA(player))
